@@ -25,7 +25,6 @@
 		62226F3C2E6B42B100053F02 /* Altruist.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Altruist.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		62226F562E6B43E900053F02 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		62226F652E6B45CC00053F02 /* AltruistTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AltruistTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		62226F752E6B4C6400053F02 /* liblldb.20.1.6.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liblldb.20.1.6.dylib; path = ../../../../../opt/homebrew/Cellar/llvm/20.1.6/lib/liblldb.20.1.6.dylib; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -78,14 +77,6 @@
 				62226F652E6B45CC00053F02 /* AltruistTests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		62226F742E6B4B0500053F02 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				62226F752E6B4C6400053F02 /* liblldb.20.1.6.dylib */,
-			);
-			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
